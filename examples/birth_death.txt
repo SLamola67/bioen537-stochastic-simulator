@@ -1,0 +1,6 @@
+# Birth-death benchmark: at stationarity E[A] = Var[A] = k1/k2 = 20.
+J1: -> A; k1
+J2: A -> ; k2
+A = 10
+k1 = 2
+k2 = 0.1

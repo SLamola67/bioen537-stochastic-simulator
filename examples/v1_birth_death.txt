@@ -1,0 +1,7 @@
+# Provisional V1 validation model: stationary A is Poisson(mean = variance = 20).
+# Initial A=0 is intentional, so the ensemble shows relaxation to stationarity.
+J1: -> A; k1
+J2: A -> ; k2
+A = 0
+k1 = 2
+k2 = 0.1

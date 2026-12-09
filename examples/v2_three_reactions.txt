@@ -1,0 +1,11 @@
+# V2: at least three reactions, with analytically known mean dynamics.
+# This is intentionally NOT a birth-death-only model.
+J1: -> A; k_birth
+J2: A -> B; k_convert
+J3: B -> ; k_remove
+
+A = 0
+B = 0
+k_birth = 2
+k_convert = 0.15
+k_remove = 0.08

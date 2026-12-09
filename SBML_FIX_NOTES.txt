@@ -1,0 +1,19 @@
+BIOEN 537 — Milestone 4 SBML compatibility patch
+
+Your libSBML: 5.21.2. The previous four model failures were triggered
+by calling Reaction.setFast(False) on an SBML Level 3 Version 2 reaction.
+L3V2 removed the fast attribute, so the call returns -2 (unexpected attribute).
+
+Fixed: sbml_export.py no longer calls setFast. The reaction is still marked
+irreversible via setReversible(False). A strict mock regression test was added.
+
+Spyder:
+1. Extract this ZIP into a new folder (do not merge with older milestones).
+2. Restart kernel and open check_libsbml.py from the NEW folder.
+3. Run F5. Record the four model results. If a new error occurs,
+   share the full output so we can identify the next issue.
+4. Run run_tests.py; expected: 74 tests, OK.
+
+Important: test results shown by run_tests.py are local unit tests using
+fake libSBML where specified; real SBML output and Tellurium compatibility
+are still to be confirmed on your Windows Python installation.

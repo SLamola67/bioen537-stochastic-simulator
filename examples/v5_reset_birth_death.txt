@@ -1,0 +1,8 @@
+# V5: birth-death process, reset A to zero at t=20.
+# For t>=20, the exact ensemble mean is 20*(1-exp(-0.1*(t-20))).
+J1: -> A; k_birth
+J2: A -> ; k_death
+A = 10
+k_birth = 2
+k_death = 0.1
+at time > 20: A = 0

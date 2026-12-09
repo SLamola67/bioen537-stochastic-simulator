@@ -1,0 +1,8 @@
+Milestone 5: web application and validation interface
+- New: app.py, web_services.py, web_validation.py, check_web_setup.py, launch_web_app.bat.
+- Previous scientific engine kept intact; earlier 74 tests remain included.
+- Additional 18 tests cover web-facing helpers and validation previews.
+- All 92 tests passed in the build environment on Dec 5, 2026.
+- Actual Streamlit installation not available to test in this build environment.
+- Real libSBML and Tellurium checks rely on the user's local environment.
+- Public deployment has not yet been performed.

@@ -1,0 +1,8 @@
+# Full deployment profile: the simulator, libSBML export, and independent V2 comparison.
+# Select Python 3.11 in Streamlit Community Cloud Advanced settings.
+# Streamlit 1.68.0 is the version verified in Steve's Windows setup.
+streamlit==1.68.0
+numpy>=1.26,<3
+matplotlib>=3.7,<4
+python-libsbml>=5.20,<6
+tellurium==2.2.13.1

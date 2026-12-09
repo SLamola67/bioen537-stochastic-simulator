@@ -1,0 +1,8 @@
+# Fallback if Tellurium's scientific dependencies fail to install on cloud.
+# The app still supports the self-written simulator, V1, V3, V4, V5,
+# Antimony and SBML export. V2 MUST be run and documented locally.
+# To deploy this fallback, COPY this file's contents to requirements.txt.
+streamlit==1.68.0
+numpy>=1.26,<3
+matplotlib>=3.7,<4
+python-libsbml>=5.20,<6

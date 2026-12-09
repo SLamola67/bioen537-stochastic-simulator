@@ -1,0 +1,7 @@
+# State-triggered event: stop synthesis on the FIRST firing that raises A above 12.
+J1: -> A; k_birth
+J2: A -> ; k_death
+A = 0
+k_birth = 3
+k_death = 0.05
+at A > 12: k_birth = 0

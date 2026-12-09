@@ -1,0 +1,10 @@
+metric,value
+n_runs,1000
+end_time,200
+seed,2026
+theoretical_steady_mean,20.0
+theoretical_steady_variance,20.0
+observed_mean,20.039
+observed_variance,20.06154054054054
+observed_sd,4.479011111901883
+variance_to_mean_ratio,1.001124833601504

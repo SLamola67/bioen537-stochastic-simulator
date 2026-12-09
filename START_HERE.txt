@@ -1,0 +1,23 @@
+BIOEN 537 — MILESTONE 6: PUBLISH THE WEBPAGE
+Developer: Steve Lamola | December 5, 2026
+
+1. KEEP your successfully running Milestone 5 folder as backup.
+2. EXTRACT this entire ZIP and open DEPLOYMENT_GUIDE.md.
+3. CREATE a GitHub repository. Upload the project files INSIDE the extracted
+   BIOEN537_Simulator_Milestone6 folder; app.py and requirements.txt must be at
+   the root of the repository. Preserve .streamlit/config.toml.
+4. GO TO https://share.streamlit.io/ and select Create app -> I have an app.
+   Choose your repository, main branch, app.py, and Python 3.11 in Advanced.
+5. TEST the real public streamlit.app URL using RELEASE_CHECKLIST.md.
+
+Before publishing, run run_tests.py in Spyder and check output 'Ran 97 tests ... OK'.
+
+If the hosted Linux build cannot install Tellurium, DEPLOYMENT_GUIDE.md explains
+how to use requirements-core.txt as a documented fallback. In this mode, V2
+remains a LOCAL Tellurium validation and must be shown in the final report.
+
+This ZIP does not itself create or publish a website.
+The repository and Streamlit cloud deployment still require your own sign-in.
+
+Final report: FINAL_REPORT_DRAFT.md (V2 results and public URL still need evidence)
+Live-demo outline: DEMO_SCRIPT.md

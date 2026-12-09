@@ -1,0 +1,19 @@
+# Exported by Steve Lamola's BIOEN 537 simulator.
+# Kinetic laws are EXPLICIT; model input uses a shorter mass-action syntax.
+# Species amounts are molecule counts; volume = 1 makes numerical
+# concentration and amount values identical in this reference model.
+model BIOEN537_Model()
+  compartment BIOEN537_volume = 1;
+  species A in BIOEN537_volume;
+  species B in BIOEN537_volume;
+
+  J1:  -> A; k_birth;
+  J2: A -> B; k_convert*A;
+  J3: B -> ; k_remove*B;
+
+  A = 0;
+  B = 0;
+  k_birth = 2;
+  k_convert = 0.15;
+  k_remove = 0.08;
+end
