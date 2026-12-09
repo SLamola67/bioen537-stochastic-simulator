@@ -79,12 +79,12 @@ def run_v1(*, n_runs: int = 1000, seed: int = 2026) -> ValidationResult:
 def run_v2(*, n_runs: int = 500, seed: int = 2026) -> ValidationResult:
     """Our solver versus actual Tellurium r.gillespie, not an emulated comparator."""
     try:
-        import tellurium  # noqa: F401
+        import tellurium
     except ImportError as exc:
         raise RuntimeError(
-            "V2 requires Tellurium in the Python environment running this webpage. "
-            "Use the same Tellurium-enabled interpreter as Spyder, or install the optional validation dependencies."
+            f"Tellurium import failed: {type(exc).__name__}: {exc}"
         ) from exc
+        
     from tellurium_comparison import run_tellurium_ensemble, compare_ensembles
     if n_runs < 2:
         raise ValueError("V2 requires at least two independent runs per engine")
